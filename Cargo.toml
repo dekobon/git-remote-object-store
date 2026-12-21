@@ -103,7 +103,7 @@ url = "2"
 # `gix`'s defaults causes the rest of the gix tree to be compiled without
 # `sha1` and reintroduces the non-exhaustive-match build error in
 # gix-hash. Keep the defaults until we have a reason to slim the tree.
-gix = "0.83"
+gix = "0.88"
 gix-hash = { version = "0.25", features = ["sha1"] }
 gix-pack = "0.70"
 gix-validate = "0.11"
